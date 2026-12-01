@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Kevin Ferry is a full-stack software engineer. Explore DrumTrainer, FitnessApp, and his work building production software.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kevin Ferry | Software Engineer">
+  <meta property="og:description" content="Software engineering portfolio, selected projects, and résumé.">
+  <meta property="og:url" content="https://kevinferry1.github.io/">
+  <meta property="og:image" content="https://kevinferry1.github.io/assets/social-card.png">
+  <meta property="og:image:alt" content="Kevin Ferry, full-stack software engineer">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://kevinferry1.github.io/">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Kevin Ferry | Software Engineer</title>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">KF</span> Kevin Ferry</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-resume" href="assets/kevin-ferry-resume.pdf">Résumé <span class="file-type">PDF</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" aria-labelledby="intro-heading">
+      <div class="hero-art" aria-hidden="true"><span>KF</span></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-role">Full-stack software engineer</p>
+        <h1 id="intro-heading">Kevin Ferry</h1>
+        <p class="hero-summary">I build software for the way people work and practice, from a production platform for construction proposals to a drum trainer that measures timing hit by hit.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#work">Explore my projects</a>
+          <a class="button button-inverse" href="https://www.linkedin.com/in/kevin-ferry-55b210209/">Connect on LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="section-heading">
+        <h2 id="work-heading">Selected projects</h2>
+        <a class="text-link" href="https://github.com/KevinFerry1">GitHub profile</a>
+      </div>
+      <div class="project-grid">
+        <article class="project" id="drumtrainer" aria-labelledby="drum-title">
+          <div class="project-art drum-art" aria-hidden="true">
+            <div class="drum-window">
+              <div class="graphic-heading"><span>Practice timeline</span><span class="graphic-caption">Illustration</span></div>
+              <div class="drum-timeline">
+                <span>Hi-hat</span><div class="drum-lane lane-hat"></div>
+                <span>Snare</span><div class="drum-lane lane-snare"></div>
+                <span>Kick</span><div class="drum-lane lane-kick"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-heading">
+              <h3 id="drum-title">DrumTrainer</h3>
+              <span class="status status-live">Public beta</span>
+            </div>
+            <p>A desktop drum practice app that combines MIDI and microphone input to show which hits were early, late, or missed.</p>
+            <ul class="tech" aria-label="Technologies"><li>Swift</li><li>MIDI</li><li>Audio processing</li></ul>
+            <div class="project-links"><a class="button button-dark" href="https://kevinferry1.github.io/DrumTrainer/">Visit DrumTrainer</a></div>
+          </div>
+        </article>
+
+        <article class="project" id="fitnessapp" aria-labelledby="fitness-title">
+          <div class="project-art fitness-art" aria-hidden="true">
+            <div class="fitness-window">
+              <div class="graphic-heading"><span>Weekly training</span><span class="graphic-caption">Illustration</span></div>
+              <div class="fitness-chart">
+                <span style="--bar: 48%" data-day="M"></span>
+                <span style="--bar: 78%" data-day="T"></span>
+                <span style="--bar: 29%" data-day="W"></span>
+                <span style="--bar: 100%" data-day="T"></span>
+                <span style="--bar: 58%" data-day="F"></span>
+                <span style="--bar: 84%" data-day="S"></span>
+                <span style="--bar: 38%" data-day="S"></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-heading">
+              <h3 id="fitness-title">FitnessApp</h3>
+              <span class="status status-progress">Website in progress</span>
+            </div>
+            <p>A mobile-first workout, nutrition, and bodyweight tracker that saves entries offline and syncs when a connection returns.</p>
+            <ul class="tech" aria-label="Technologies"><li>Angular</li><li>Django</li><li>IndexedDB</li></ul>
+            <div class="project-links"><a class="button button-outline" href="https://github.com/KevinFerry1/FitnessApp">View FitnessApp code</a></div>
+          </div>
+        </article>
+      </div>
+
+      <article class="more-project" id="fantasy-premier-league" aria-labelledby="fpl-title">
+        <div>
+          <h3 id="fpl-title">Fantasy Premier League Optimizer</h3>
+          <p>A Python project that uses player stats to select a squad within budget, position, and injury constraints.</p>
+        </div>
+        <a class="text-link" href="https://github.com/KevinFerry1/Fantasy-Premier-League-Algorithm">View FPL code</a>
+      </article>
+    </section>
+
+    <section class="section experience" id="experience" aria-labelledby="experience-heading">
+      <div class="experience-copy">
+        <h2 id="experience-heading">Experience</h2>
+        <h3>Software Engineer at Aegis Project Controls</h3>
+        <p>I built a production proposal platform that consolidated five applications. My work spanned Django APIs, Angular workflows, database modeling, access controls, deployment, and integrations including Salesforce.</p>
+        <p>During earlier internships at Aegis, I cut Excel export time by 95% and built interactive cost analytics from construction scheduling data.</p>
+        <p class="education"><strong>University of Maryland, College Park</strong><br>B.S. in Computer Science</p>
+      </div>
+      <div class="resume-panel">
+        <h3>Résumé</h3>
+        <p>Work history, education, and technical skills.</p>
+        <a class="button button-dark" href="assets/kevin-ferry-resume.pdf" download>Download résumé <span class="file-type">PDF</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><h2>Get in touch</h2><p>For roles and project conversations, reach me on LinkedIn.</p></div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/kevin-ferry-55b210209/">LinkedIn</a>
+        <a href="https://github.com/KevinFerry1">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

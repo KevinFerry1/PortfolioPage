@@ -235,7 +235,6 @@ a:focus-visible { outline: 3px solid #455de2; outline-offset: 4px; }
 .project h3 { font-size: clamp(1.65rem, 3vw, 2.15rem); }
 .status { border-radius: 99rem; padding: .2rem .65rem; font-size: .875rem; font-weight: 720; }
 .status-live { color: #12533f; background: #e0f4eb; }
-.status-progress { color: #35427d; background: #ecefff; }
 .project p, .more-project p, .experience p, .site-footer p { color: var(--muted); }
 .tech {
   display: flex;
@@ -301,6 +300,8 @@ a:focus-visible { outline: 3px solid #455de2; outline-offset: 4px; }
   .hero-art { left: 44%; opacity: .24; }
   .project-grid, .experience { grid-template-columns: minmax(0, 1fr); }
   .project-art { min-height: 170px; padding: 1rem; }
+  .project-links { gap: .5rem; }
+  .project-links .button { padding-inline: .75rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0s !important; }

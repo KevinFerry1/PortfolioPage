@@ -1,6 +1,6 @@
 # Kevin Ferry’s portfolio
 
-A buildless, single-page portfolio, published at [kevinferry1.github.io](https://kevinferry1.github.io/). GitHub Pages serves the root of the `main` branch.
+A buildless, single-page portfolio, published at [kevinferry1.github.io/PortfolioPage](https://kevinferry1.github.io/PortfolioPage/). GitHub Pages serves the root of the `main` branch.
 
 ## Make an update
 

@@ -30,8 +30,8 @@
         <details class="nav-resumes">
           <summary>Résumés</summary>
           <div class="resume-menu">
-            <a href="assets/kevin-ferry-forward-deployed-engineer-resume.pdf">Forward-Deployed / Applied AI Résumé</a>
             <a href="assets/kevin-ferry-resume.pdf">Software Engineering Résumé</a>
+            <a href="assets/kevin-ferry-forward-deployed-engineer-resume.pdf">Forward-Deployed / Applied AI Résumé</a>
           </div>
         </details>
       </nav>
@@ -130,11 +130,11 @@
       <div class="resume-panel" id="resumes">
         <h3>Résumés</h3>
         <div class="resume-actions">
-          <a class="button button-dark" href="assets/kevin-ferry-forward-deployed-engineer-resume.pdf" download>
-            <span>Forward-Deployed / Applied AI Résumé</span> <span class="file-type">PDF</span>
-          </a>
-          <a class="button button-outline" href="assets/kevin-ferry-resume.pdf" download="kevin-ferry-software-engineering-resume.pdf">
+          <a class="button button-dark" href="assets/kevin-ferry-resume.pdf" download="kevin-ferry-software-engineering-resume.pdf">
             <span>Software Engineering Résumé</span> <span class="file-type">PDF</span>
+          </a>
+          <a class="button button-outline" href="assets/kevin-ferry-forward-deployed-engineer-resume.pdf" download>
+            <span>Forward-Deployed / Applied AI Résumé</span> <span class="file-type">PDF</span>
           </a>
         </div>
       </div>
@@ -150,5 +150,14 @@
       </div>
     </div>
   </footer>
+  <script>
+    const resumeDisclosure = document.querySelector(".nav-resumes");
+
+    document.addEventListener("click", (event) => {
+      if (resumeDisclosure.open && !resumeDisclosure.contains(event.target)) {
+        resumeDisclosure.open = false;
+      }
+    });
+  </script>
 </body>
 </html>

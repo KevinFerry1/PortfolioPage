@@ -22,7 +22,7 @@ body {
 h1, h2, h3, p { margin: 0; }
 h1, h2, h3 { line-height: 1.12; letter-spacing: -.04em; }
 a { color: inherit; }
-a:focus-visible { outline: 3px solid #455de2; outline-offset: 4px; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #455de2; outline-offset: 4px; }
 .container { width: min(1180px, calc(100% - 80px)); margin-inline: auto; }
 .skip-link {
   position: fixed;
@@ -37,7 +37,7 @@ a:focus-visible { outline: 3px solid #455de2; outline-offset: 4px; }
 
 .site-header { background: #fff; border-bottom: 1px solid var(--line); }
 .header-inner, .site-header nav, .brand { display: flex; align-items: center; }
-.header-inner { min-height: 76px; justify-content: space-between; gap: 1rem; }
+.header-inner { position: relative; min-height: 76px; justify-content: space-between; gap: 1rem; }
 .brand { gap: .7rem; font-weight: 750; text-decoration: none; white-space: nowrap; }
 .brand-mark {
   display: grid;
@@ -52,9 +52,29 @@ a:focus-visible { outline: 3px solid #455de2; outline-offset: 4px; }
   letter-spacing: -.07em;
 }
 .site-header nav { flex-wrap: wrap; gap: clamp(.75rem, 2.4vw, 2rem); }
-.site-header nav a { font-weight: 650; font-size: .9375rem; text-decoration: none; }
-.site-header nav a:hover { color: var(--blue); }
-.nav-resume { border: 1px solid var(--line); border-radius: .5rem; padding: .35rem .65rem; }
+.site-header nav a, .nav-resumes summary { font-weight: 650; font-size: .9375rem; text-decoration: none; }
+.site-header nav a:hover, .nav-resumes summary:hover { color: var(--blue); }
+.nav-resumes summary {
+  cursor: pointer;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  padding: .45rem .65rem;
+}
+.resume-menu {
+  position: absolute;
+  z-index: 2;
+  inset-block-start: calc(100% + .25rem);
+  inset-inline-end: 0;
+  display: grid;
+  inline-size: min(19rem, 100%);
+  padding: .35rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: #fff;
+  box-shadow: 0 8px 20px #101c361f;
+}
+.resume-menu a { padding: .6rem .65rem; border-radius: .35rem; }
+.resume-menu a:hover { background: #edf1ff; }
 .file-type {
   margin-left: .3rem;
   font: 700 .75rem/1 ui-monospace, Consolas, monospace;
@@ -209,7 +229,8 @@ a:focus-visible { outline: 3px solid #455de2; outline-offset: 4px; }
 .education strong { color: var(--ink); }
 .resume-panel { padding: clamp(1.1rem, 3vw, 1.7rem); border: 1px solid #cbd5f3; border-radius: 1rem; background: #eaf0ff; }
 .resume-panel h3 { margin-top: 0; font-size: 1.7rem; }
-.resume-panel .button { margin-top: 1.05rem; }
+.resume-actions { display: grid; gap: .65rem; margin-top: 1rem; }
+.resume-actions .button { text-align: center; }
 .site-footer { background: #fff; border-top: 1px solid var(--line); }
 .footer-inner { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: .85rem 1.5rem; padding-block: 1.7rem; }
 .footer-inner h2 { font-size: 1.4rem; margin-bottom: .35rem; }
@@ -226,7 +247,7 @@ a:focus-visible { outline: 3px solid #455de2; outline-offset: 4px; }
   .container { width: calc(100% - 32px); }
   .header-inner { min-height: 65px; flex-wrap: wrap; gap: 0 .9rem; padding-block: .45rem; }
   .site-header nav { gap: .7rem; }
-  .site-header nav a, .brand { font-size: .875rem; }
+  .site-header nav a, .nav-resumes summary, .brand { font-size: .875rem; }
   .hero { min-height: 0; margin-top: 1.15rem; padding: 2.25rem 1.2rem; border-radius: 1rem; }
   .hero h1 { font-size: clamp(2.85rem, 10.5vw, 4.8rem); }
   .hero-art { left: 44%; opacity: .24; }

@@ -7,7 +7,7 @@
   <meta name="description" content="Kevin Ferry is a full-stack software engineer. Explore his projects DrumTrainer, Form, and FactoryOps AI.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Kevin Ferry | Software Engineer">
-  <meta property="og:description" content="Software engineering portfolio, selected projects, and résumé.">
+  <meta property="og:description" content="Software engineering portfolio, selected projects, and résumés.">
   <meta property="og:url" content="https://kevinferry1.github.io/PortfolioPage/">
   <meta property="og:image" content="https://kevinferry1.github.io/PortfolioPage/assets/social-card.png">
   <meta property="og:image:alt" content="Kevin Ferry, full-stack software engineer">
@@ -27,7 +27,13 @@
       <nav aria-label="Main navigation">
         <a href="#work">Projects</a>
         <a href="#experience">Experience</a>
-        <a class="nav-resume" href="assets/kevin-ferry-resume.pdf">Résumé <span class="file-type">PDF</span></a>
+        <details class="nav-resumes">
+          <summary>Résumés</summary>
+          <div class="resume-menu">
+            <a href="assets/kevin-ferry-forward-deployed-engineer-resume.pdf">Forward-Deployed / Applied AI Résumé</a>
+            <a href="assets/kevin-ferry-resume.pdf">Software Engineering Résumé</a>
+          </div>
+        </details>
       </nav>
     </div>
   </header>
@@ -121,10 +127,16 @@
         <p>During earlier internships at Aegis, I cut Excel export time by 95% and built interactive cost analytics from construction scheduling data.</p>
         <p class="education"><strong>University of Maryland, College Park</strong><br>B.S. in Computer Science</p>
       </div>
-      <div class="resume-panel">
-        <h3>Résumé</h3>
-        <p>Work history, education, and technical skills.</p>
-        <a class="button button-dark" href="assets/kevin-ferry-resume.pdf" download>Download résumé <span class="file-type">PDF</span></a>
+      <div class="resume-panel" id="resumes">
+        <h3>Résumés</h3>
+        <div class="resume-actions">
+          <a class="button button-dark" href="assets/kevin-ferry-forward-deployed-engineer-resume.pdf" download>
+            <span>Forward-Deployed / Applied AI Résumé</span> <span class="file-type">PDF</span>
+          </a>
+          <a class="button button-outline" href="assets/kevin-ferry-resume.pdf" download="kevin-ferry-software-engineering-resume.pdf">
+            <span>Software Engineering Résumé</span> <span class="file-type">PDF</span>
+          </a>
+        </div>
       </div>
     </section>
   </main>

@@ -179,7 +179,15 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #455de2; outline-off
 .project-preview-drum { background: #252525; }
 .project-preview-form { background: #17291e; }
 .project-preview-factory { aspect-ratio: 16 / 9; }
+.project-preview-billiards { aspect-ratio: 20 / 13; }
 .project-preview img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; }
+.project-cover { margin: 0; }
+.project-cover figcaption {
+  padding: .65rem clamp(1rem, 2.5vw, 1.65rem);
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .875rem;
+}
 
 .project-content { display: flex; flex-direction: column; flex: 1; align-items: flex-start; padding: clamp(1rem, 2.5vw, 1.65rem); }
 .project-heading { display: flex; width: 100%; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .6rem 1rem; margin-bottom: .65rem; }
@@ -188,6 +196,9 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #455de2; outline-off
 .status-live { color: #12533f; background: #e0f4eb; }
 .status-prototype { color: #70430d; background: #fff0d7; }
 .project p, .more-project p, .experience p, .site-footer p { color: var(--muted); }
+.project-features { margin: .75rem 0 0; padding-inline-start: 1.2rem; color: var(--muted); }
+.project-features li + li { margin-top: .35rem; }
+.project-features strong { color: var(--ink); }
 .tech {
   display: flex;
   flex-wrap: wrap;
